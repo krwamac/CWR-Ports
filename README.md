@@ -1,4 +1,4 @@
-# poseidon android port
+# poseidon android port Jaja natürlich
 
 this repository holds the android arm64 port of the engine and game source code (codename poseidon) behind arma: cold war assault. the code has been modernized to c++20 and built with cmake and clang. it features a custom gles32 backend specifically designed for mobile devices.
 
